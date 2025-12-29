@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Đăng kí</h1>
+    <form action="http:www.ynhi.com" method="post">
+      <lable for="username">Họ và tên:</lable>
+      <input id="username" type="text" name="Họ và tên" /><br />
+
+      <label for="dob">Ngày sinh:</label>
+      <input id="dob" type="date" name="dob" /><br />
+
+      <label>Giới tính:</label>
+      <input type="radio" name="Giới tính" value="Nam" />
+      <label>Nam</label>
+      <input type="radio" name="Giới tính" value="Nữ" />
+      <label>Nữ</label><br />
+
+      <label for="username">Số căn cước công dân:</label>
+      <input id="cccd" type="text" name="Số căn cước công dân" /><br />
+
+      <label for="dob">Ngày cấp:</label>
+      <input id="dob" type="date" name="dob" /><br />
+
+      <label for="address">Địa chỉ:</label>
+      <input id="address" type="text" name="Địa chỉ" /><br />
+
+      <label for="telephone">Số điện thoại:</label>
+      <input
+        id="telephone"
+        type="tel"
+        name="Số điện thoại"
+        pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}"
+      /><br />
+
+      <label for="email">Email:</label>
+      <input id="email" type="email" name="email" /><br />
+
+      <label for="address">Địa chỉ thường trú</label>
+      <input id="address" type="text" name="Địa chỉ thường trú" /><br />
+
+      <label for="address">Địa chỉ tạm trú:</label>
+      <input id="address" type="text" name="Địa chỉ tạm trú" /><br />
+
+      <label>Loại căn cước công dân:</label>
+      <input
+        type="radio"
+        name="Loại căn cước công dân"
+        value="Căn cước công dân mới"
+      />
+      <label>Loại căn cước công dân mới</label>
+      <input
+        type="radio"
+        name="Loại căn cước công dân"
+        value="Căn cước công dân cũ"
+      />
+      <label>Căn cước công dân cũ</label><br />
+
+      <label for="dân tộc">Dân tộc:</label>
+      <input id="dantoc" type="text" name="Dân tộc" /><br />
+
+      <label for="Tôn giáo">Tôn giáo:</label>
+      <input id="tongiao" type="text" name="Tôn giáo" /><br />
+
+      <label for="quocgia">Quốc tịch:</label>
+      <input id="quocgia" type="text" name="Quốc tịch" /><br />
+
+      <label for="name">Họ tên cha/mẹ</label>
+      <input id="name" type="text" name="Họ tên cha/mẹ" /><br />
+
+      <label for="cccd">số CMND/CCCD của cha/mẹ:</label>
+      <input id="cccd" type="text" name="số CMND/CCCD của cha/mẹ" /><br />
+
+      <label> Tỉnh /Thành phố:</label>
+      <select>
+        <option>Chọn Tỉnh/Thành phố</option>
+        <option>hà nội</option></select
+      ><br />
+
+      <button>Gửi thông tin</button>
+    </form>
+  </body>
+</html>
